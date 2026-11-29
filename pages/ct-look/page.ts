@@ -18,11 +18,11 @@ import "@fontsource-variable/jetbrains-mono";
 import "./page.css";
 import gsap from "gsap";
 import Lenis from "lenis";
-import { projectCards } from "../projects/projects-data";
-import { esc } from "../projects/project-cards";
-import { initScrollProgress } from "../scroll/progress";
-import type { Part } from "./brain-build";
-import type { CtScene } from "./ct-scene";
+import { projectCards } from "../../src/projects/projects-data";
+import { esc } from "../../src/projects/project-cards";
+import { initScrollProgress } from "../../src/scroll/progress";
+import type { Part } from "../../src/ct/brain-build";
+import type { CtScene } from "../../src/ct/ct-scene";
 
 document.documentElement.lang = "de";
 document.title = "Kevin Schaberl — Kopf-CT";
@@ -333,7 +333,7 @@ let sceneReady = false;
   requestAnimationFrame(step);
 }
 
-import("./ct-scene").then(async ({ createCtScene }) => {
+import("../../src/ct/ct-scene").then(async ({ createCtScene }) => {
   const ct = await createCtScene(canvas, { phone: PHONE });
   // The camera backs off until the skull fits: the middle column on desktop
   // (about 0.6 × the screen height wide at distance 8.4), the canvas on
