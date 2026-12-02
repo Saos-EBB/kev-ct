@@ -64,9 +64,8 @@ Eine `PAGES`-Tabelle (URL-Name → Ordner) speist die Rollup-Inputs. Das Plugin 
 **Cons**
 
 - Bundle-Größen (`npm run build`): `ct-scene` 521 KB (135 KB gzip), `brain.worker` 283 KB, Einstieg `ct-look` 209 KB (80 KB gzip), CSS 97 KB. Der Einstieg ist so groß, weil `page.ts` die Projektdaten der Hauptseite importiert und damit deren Karten-Code und Übersetzungen mitzieht.
-- Reste aus dem Monorepo: Unter `src/projects/`, `src/i18n/`, `src/engineering/`, `packages/face-dots/` und 23 der 24 Modelle in `public/models/` (ca. 5,6 MB) wird vieles für `/ct-look` nicht gebraucht. Ein Teil davon landet trotzdem im Build (z. B. MediaPipe-WASM, 11,8 MB); `dist/` ist 36 MB groß.
+- Reste aus dem Monorepo: Unter `src/projects/`, `src/i18n/`, `src/engineering/` (Engineering-Overlay, ausgeblendet: Code bleibt, Flag `ENGINEERING_ENABLED` in `src/engineering/index.ts`), `packages/face-dots/` und 23 der 24 Modelle in `public/models/` (ca. 5,6 MB) wird vieles für `/ct-look` nicht gebraucht. Ein Teil davon landet trotzdem im Build (z. B. MediaPipe-WASM, 11,8 MB); `dist/` ist 36 MB groß.
 - `FORCE_MOTION = true` in `page.ts` ignoriert „Bewegung reduzieren“ des Betriebssystems bewusst; `page.css` hat keinen `prefers-reduced-motion`-Block.
-- Links, die nur im Monorepo funktionierten, führen hier ins 404: `/lessAdhd#…`, `/saos#…`, `/impressum`, `/datenschutz`.
 - Keine Tests, kein Linting, keine CI; einzige Prüfung ist `tsc` im Build. Keine Security-Header/CSP in `vercel.json`.
 - Die Szenen-Schwellen rechnen mit `innerHeight` statt der Viewport-Probe aus `src/core/viewport.ts`; ein Ausrichtungswechsel über die Handy-Grenze lädt die Seite neu.
 - Nur Deutsch.
