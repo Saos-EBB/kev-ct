@@ -60,28 +60,28 @@ const FINDINGS: Finding[] = [
       "Mandanten-Console mit Diff und WCAG-Kontrastprüfung",
       "Audit: 34 MB → 8 ms · JWT-Prüfung ≈ 30 % CPU behoben",
     ],
-    href: "/lessAdhd#eng/yourbrand", parts: ["frontal"],
+    href: "https://kev-less.vercel.app/lessAdhd#projects", parts: ["frontal"],
   },
   {
     id: "tschobbo", no: "02", region: "Broca- & Wernicke-Areal", sub: "Sprache sprechen · Sprache verstehen", title: "TschoBBo",
     lead: "Lokale Sprachmodelle statt Cloud — und abgeschickt wird immer von mir.",
     stats: [["590", "Tests"], ["≈ 4×", "schneller"], ["bis 92 %", "JEV"]],
     points: ["scrape · scrapers/*.ts", "filter · lib/filter-runner.ts", "anschreiben · lib/anschreiben.ts", "review · ui/", "gmail · mail/gmail.ts"],
-    href: "/lessAdhd#eng/tschobbo", parts: ["broca", "wernicke"],
+    href: "https://kev-less.vercel.app/lessAdhd#projects", parts: ["broca", "wernicke"],
   },
   {
     id: "horror", no: "03", region: "Amygdala", sub: "Angst · Schreck · Flucht", title: "Hinter dir",
     lead: "Ego-Horror im Browser · three.js. Fünf Akte, ein Spiegel.",
     stats: [["3", "Hallen"], ["20×", "Boss-Leben"], ["1", "Spiegel"]],
     points: ["Akt I · Der Gang", "Akt II · Die Tür", "Akt III · Halle 1", "Akt IV · Halle 2 & 3", "Akt V · Der Spiegel"],
-    href: "/saos#dev#horror", parts: ["amygdala"], brain: 0.4,
+    href: "https://kev-legacy-saos.vercel.app/saos#dev#horror", parts: ["amygdala"], brain: 0.4,
   },
   {
     id: "renderer", no: "04", region: "Visueller Cortex", sub: "Sehen · Formen · Tiefe", title: "3D-Renderer",
     lead: "Wireframe ohne Bibliothek — alle Modelle dieser Seite kommen aus ihm.",
     stats: [["21", "Modelle"], ["0", "Libraries"], ["3", "Konverter"]],
     points: [".obj → obj2model.js", ".stl → stl2model.js", ".dcm (CT) → dcm2stl.py → stl2model.js"],
-    href: "/lessAdhd#projects", parts: ["occipital"],
+    href: "https://kev-less.vercel.app/lessAdhd#projects", parts: ["occipital"],
   },
 ];
 
@@ -223,7 +223,7 @@ document.body.innerHTML = `
 
   <footer class="ct-footer">
     <span>© 2026 Kevin Schaberl / SAOS</span>
-    <span><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></span>
+    <span><a href="https://kev-me.vercel.app/impressum">Impressum</a><a href="https://kev-me.vercel.app/datenschutz">Datenschutz</a></span>
   </footer>`;
 
 // ── scroll ──────────────────────────────────────────────────────────────
