@@ -25,7 +25,7 @@ import type { Part } from "../../src/ct/brain-build";
 import type { CtScene } from "../../src/ct/ct-scene";
 
 document.documentElement.lang = "de";
-document.title = "Kevin Schaberl — Kopf-CT";
+document.title = "Kopf-CT | KevinSchaberl | SAØSGØNE";
 
 // Same queries as the two small layouts in page.css. Decided once at load
 // like the main page's LITE: crossing them (rotating) reloads.
