@@ -200,7 +200,7 @@ document.body.innerHTML = `
      <div class="ct-r">
       <div class="ct-cv"><small>01</small><div><b>Bodenleger</b><span>Handwerk. Der Anfang.</span></div></div>
       <div class="ct-cv"><small>02</small><div><b>Administrator</b><span>BBU: in einem Jahr 88-mal am Flughafen Wien-Schwechat.</span></div></div>
-      <div class="ct-cv"><small>03</small><div><b>Developer</b><span>Junior Fullstack. 11 Projekte auf kev.dev.</span></div></div>
+      <div class="ct-cv"><small>03</small><div><b>Developer</b><span>Junior Fullstack. 11 Projekte, davon 9 öffentlich.</span></div></div>
      </div>
     </section>
 
